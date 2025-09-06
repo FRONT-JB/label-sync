@@ -1,0 +1,49 @@
+[
+  {
+    "name": "✨ feature",
+    "color": "ffffff",
+    "description": "새로운 기능 추가"
+  },
+  { "name": "⚙️ config", "color": "fbca04", "description": "설정 파일 추가" },
+  {
+    "name": "🎨 style",
+    "color": "ffffff",
+    "description": "CSS 등 사용자 UI 디자인 변경"
+  },
+  {
+    "name": "🏷️ rename",
+    "color": "ffffff",
+    "description": "파일이나 디렉토리의 이름 수정"
+  },
+  { "name": "👻 fix", "color": "b60205", "description": "버그 수정" },
+  {
+    "name": "📃 docs",
+    "color": "ffffff",
+    "description": "문서 작업"
+  },
+  {
+    "name": "📝 comment",
+    "color": "ffffff",
+    "description": "필요한 주석 추가 및 변경"
+  },
+  {
+    "name": "🔨 refactor",
+    "color": "1d76db",
+    "description": "코드 리팩토링"
+  },
+  {
+    "name": "🚚 chore",
+    "color": "fbca04",
+    "description": "빌드 과정 또는 보조 도구 수정"
+  },
+  {
+    "name": "🚀 other",
+    "color": "fbca04",
+    "description": "기타 변경사항"
+  },
+  {
+    "name": "🧹 clean up",
+    "color": "fbca04",
+    "description": "비즈니스 로직에 변경이 없는 코드 수정"
+  }
+]

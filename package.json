@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "chalk": "4",
+    "github-label-sync": "^3.0.0"
+  },
+  "scripts": {
+    "sync": "node sync-labels.js"
+  }
+}
